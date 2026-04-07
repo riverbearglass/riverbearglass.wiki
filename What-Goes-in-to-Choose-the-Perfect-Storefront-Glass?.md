@@ -2,7 +2,7 @@
 
 If you are managing a small building or a multi-tenant commercial project, your contractor should have a reliable plan. This article shares a complete checklist to ensure smooth, durable, and compliant storefront installation.
 
-![alt](blob:https://medium.com/a80481e4-4e11-4d66-8ad1-ef5f9277bb2c)
+![alt](https://miro.medium.com/v2/resize:fit:720/format:webp/1*UKefLbu6xUzddjHTp-5ghw.jpeg)
 
 Plan The Dimensions and Site Conditions
 
