@@ -4,7 +4,7 @@ Many companies use eye-catching storefront glass that can easily grab the attent
 
 [**Commercial Glass Door Repair**](https://riverbearglass.com/) ensures natural light that can boost morale in the workforce. Employees can be motivated to work and will be in good spirits. This article shares some crucial tips to choose the best commercial glass for your office.
 
-![alt](https://whimuc.com/YBCHh1iN9PFFoSKyPX2kRy/DNvNjC8ZqQT4k3.jpeg)
+![alt](https://gitlab.com/river-bear-glass/riverbearglass/-/wikis/uploads/f94b8f186a0e6f131e4daa0da1290d7f/River_Bear_Glass_5.jpg)
 
 **Thermal Performance**
 
