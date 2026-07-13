@@ -34,4 +34,4 @@ Choosing the bid may save money initially but could result in higher repair or r
 
 **Call to Action**
 
-Ready to upgrade your property's windows? [Contact a trusted commercial window installation professional](https://riverbearglass.com/contact/) today to schedule a consultation call us at [**(916) 252-1374**](tel:%20916-252-1374)  and receive a customised estimate. Discover solutions designed to improve your building's performance and curb appeal.
+Ready to upgrade your property's windows? [**Contact a trusted commercial window installation professional**](https://riverbearglass.com/contact/) today to schedule a consultation call us at [**(916) 252-1374**](tel:%20916-252-1374)  and receive a customised estimate. Discover solutions designed to improve your building's performance and curb appeal.
