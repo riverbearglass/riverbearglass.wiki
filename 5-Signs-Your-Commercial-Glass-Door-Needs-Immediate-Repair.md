@@ -1,6 +1,6 @@
 _**Your commercial glass door is key to security, easy access and how customers feel. Cracked glass, hard-to-move doors, broken hardware, air or water gaps and closure issues must not be ignored. Getting help as soon as trouble appears is a wise way to protect your investment and keep a safe business setting.**_
 
-![alt](blob:https://www.evernote.com/d793533c-0989-4597-8a84-b8ea16ac26b2)
+![alt](https://miro.medium.com/v2/resize:fit:720/format:webp/1*Y9jKOrSmSSOBqalnlOHwfA.jpeg)
 
 Commercial glass doors make a welcome while letting people see inside, keeping the building safe and letting customers and staff move in easily. Even small damage can quickly turn into a safety or operational problem. Knowing when to arrange [**Commercial Glass Door Repair Dixon**](https://riverbearglass.com/) can stop damage and keep your business entrance working well.
 
